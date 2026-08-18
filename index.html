@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>다중분광 이미지 뷰어</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>다중분광 이미징 뷰어</h1>
+        
+        <!-- 이미지 출력 영역 -->
+        <div class="image-display">
+            <img id="spectral-image" src="images/0360nm.png" alt="분광 이미지">
+        </div>
+
+        <!-- 파장 조절 컨트롤러 -->
+        <div class="controls">
+            <button id="prev-btn" type="button" class="nav-btn">&lt; 이전</button>
+
+            <label for="wavelength-range" class="sr-only">파장 선택 슬라이더</label>
+            <input type="range" id="wavelength-range" min="0" max="25" step="1" value="0">
+            
+            <div class="value-display">
+                <input type="number" id="wavelength-input" value="360">
+                <span>nm</span>
+            </div>
+
+            <button id="next-btn" type="button" class="nav-btn">다음 &gt;</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
